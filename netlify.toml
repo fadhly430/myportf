@@ -1,0 +1,7 @@
+# Static site: index.html and assets live in the repository root, no build step required.
+[build]
+  publish = "."
+  command = ""
+
+[build.environment]
+  NODE_VERSION = "22"
